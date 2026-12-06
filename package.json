@@ -1,0 +1,20 @@
+{
+  "name": "pi-srules",
+  "version": "1.0.0",
+  "description": "Markdown-based session rules for Pi — inject reusable .md presets on every inference, per-session and compaction-proof",
+  "license": "MIT",
+  "author": "Leandro Soneja",
+  "homepage": "https://github.com/lcsoneja/pi-srules#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/lcsoneja/pi-srules.git" },
+  "bugs": { "url": "https://github.com/lcsoneja/pi-srules/issues" },
+  "keywords": ["pi-package", "pi-extension", "session-rules", "prompt"],
+  "type": "module",
+  "files": ["extensions", "examples", "README.md", "LICENSE", "CHANGELOG.md"],
+  "pi": { "extensions": ["./extensions/srules.ts"] },
+  "engines": { "node": ">=20.6.0" },
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
